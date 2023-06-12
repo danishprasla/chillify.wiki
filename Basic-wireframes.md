@@ -4,8 +4,11 @@
 # Home page
 ![](https://cdn.discordapp.com/attachments/1117955975144538132/1117957845158219856/image.png)
 
-# Playlist page
+# Playlist page && 
 ![](https://media.discordapp.net/attachments/1117955975144538132/1117959282894311524/image.png?width=1824&height=1146)
+
+# Liked List page
+* Will be similar to the playlist page but instead of displaying the playlist info, the h1 will just display "Liked Songs"
 
 # Sign-up form modal
 ![](https://media.discordapp.net/attachments/1117955975144538132/1117961437021745152/image.png?width=978&height=1002)
