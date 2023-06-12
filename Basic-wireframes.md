@@ -1,0 +1,8 @@
+# Landing page: 
+![](https://media.discordapp.net/attachments/1117955975144538132/1117955977849876551/image.png?width=892&height=1146)
+
+# Home page
+![](https://cdn.discordapp.com/attachments/1117955975144538132/1117957845158219856/image.png)
+
+# Playlist page
+![](https://media.discordapp.net/attachments/1117955975144538132/1117959282894311524/image.png?width=1824&height=1146)
