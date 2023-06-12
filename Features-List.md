@@ -15,7 +15,8 @@
 * Logged-in users can delete their playlist
 
 4. Liked songs
-* Logged-in users can view all songs they have liked 
+* Logged-in users can view all songs they have liked
+* Logged-in users can add/remove songs to/from their like list
 
 BONUS FTs.
 * Logged-in users can search for music based on the title via a search bar
