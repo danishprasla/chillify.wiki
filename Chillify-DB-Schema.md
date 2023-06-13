@@ -1,1 +1,1 @@
-![DB Schema](https://phillyrollv2.s3.us-east-2.amazonaws.com/popeye/Chillify.png)
+![DB Schema](https://cdn.discordapp.com/attachments/1117955975144538132/1118207908400873512/Chillify_1.png)
