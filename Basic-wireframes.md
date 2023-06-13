@@ -16,3 +16,9 @@
 # Log In form modal
 ![](https://cdn.discordapp.com/attachments/1117955975144538132/1117962187626000464/image.png)
 
+# Post Song modal
+![](https://cdn.discordapp.com/attachments/1117955975144538132/1118204116628414485/image.png)
+
+# Post Playlist modal
+![](https://media.discordapp.net/attachments/1117955975144538132/1118204263517147287/image.png?width=926&height=740)
+
