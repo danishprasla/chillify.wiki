@@ -18,9 +18,10 @@
 * I should be able to click on the heart to either like/dislike a song
     * Once a song is added to my liked list I should be able to see the song in my liked list section
 * When hovered over the song tile, I should see three dots to the right of the heart which when clicked, will open a dropdown with options to add the song to my playlist (if I have any playlists)
-* I should be able to click on a "my music" to view my uploaded songs
+* I should be able to click on "my music" to view my uploaded songs
     * from this page I should have the option to delete or update my song's details such as the name, genre, and file content.
-
+* When hovering over a song tile, I should see a blue play icon which when clicked on will play the track and queue the other tracks within that playlist/genre.
+* I should be able to interact with the player buttons (volume slider, track slider, play/pause, skip track, reverse track, shuffle, and repeat)
 
 
 ## Playlists
