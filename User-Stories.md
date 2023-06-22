@@ -13,19 +13,19 @@
 
 ## Music
 * On the home page after logging in, I should see three sections in the main body: my playlists, genres, and public playlists.
-I should be able to click on any of the tiles from the aforementioned categories to be redirected to the genre's/playlist's page which will then display all the songs in that genre
+* I should be able to click on any of the tiles from the aforementioned categories to be redirected to the genre's/playlist's page which will then display all the songs in that genre
 * A heart button should show up on the right side of the song tile. If the song is already liked, the heart will be filled in a shade of blue. If the song is not liked, the heart should be empty. 
 * I should be able to click on the heart to either like/dislike a song
     * Once a song is added to my liked list I should be able to see the song in my liked list section
 * When hovered over the song tile, I should see three dots to the right of the heart which when clicked, will open a dropdown with options to add the song to my playlist (if I have any playlists)
-* If I have songs that belong to me, I should be able to see an option to click on the sidebar that says "my songs" which will open up a page that lists all my current songs.
+* I should be able to click on a "my music" to view my uploaded songs
     * from this page I should have the option to delete or update my song's details such as the name, genre, and file content.
 
 
 
 ## Playlists
-* I should be able to click on a button on the home page to display popular playlists which will then display the songs belonging to that playlist 
-* I should be able to create my own playlist from a button on my side bar.
+* I should be able to view all of my playlists and all public playlists from the home page.
+* I should be able to create my own playlist from a button on my side bar (plus icon).
     * When the button is clicked, a modal should be opened which prompts me to enter my playlist's details such as the name and cover image
-* When I have a playlist of my own, I should have the option to edit or delete the playlist. 
+* When I have a playlist of my own, I should have the option to edit or delete the playlist from the playlist's page. 
 
